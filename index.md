@@ -1,37 +1,83 @@
-## Welcome to GitHub Pages
 
-You can use the [editor on GitHub](https://github.com/KewalinSamart/KewalinSamart/edit/gh-pages/index.md) to maintain and preview the content for your website in Markdown files.
+---
+layout: page
+title: "Home"
+permalink: /
+---
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+# Hi, I'm Kewalin Samart! 👋
 
-### Markdown
+Welcome to my personal academic (or not-so-academic) website.
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+This is where I share things I've learned and enjoyed, both in and outside of school.
 
-```markdown
-Syntax highlighted code block
+---
 
-# Header 1
-## Header 2
-### Header 3
+## 🌱 A Little About Me
+I successfully defended my PhD a few weeks ago and I'm now transitioning into a new chapter of my career. 
 
-- Bulleted
-- List
+My background is in computational mathematics, and computational biology.
 
-1. Numbered
-2. List
+Outside of work, I enjoy swimming, running,
+working out, singing, listening to music, and cooking.
 
-**Bold** and _Italic_ and `Code` text
+---
 
-[Link](url) and ![Image](src)
-```
+## 🧠 Statistics, ML & DL
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+A space for learning, exploring, and sharing ideas about
+data science and computational methods.
 
-### Jekyll Themes
+Things I write about:
 
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/KewalinSamart/KewalinSamart/settings/pages). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
+- Statistics and statistical intuition
+- Machine learning/deep learning concepts
+- Practical Python/R and data science
+- Technical concept digests
 
-### Support or Contact
+[Explore the Tech Blog →](/blog/tech/)
 
-Having trouble with Pages? Check out our [documentation](https://docs.github.com/categories/github-pages-basics/) or [contact support](https://support.github.com/contact) and we’ll help you sort it out.
+---
+
+## 🍳 Recipes from our kitchen
+
+I love cooking for my loved ones. 
+
+Here I share our favorite Thai and American recipes originating from my family in Thailand and my American partner.
+
+- Our comfort meals
+- Baking and desserts
+
+[Explore Recipes →](/blog/recipes/)
+
+---
+
+## ✨ Life & Little Things
+
+A collection of personal notes, experiences, and things
+that make life interesting.
+
+- Life after the Ph.D.
+- Starting a new career
+- Travel and everyday adventures
+- Pet friends' collection 🐶
+
+[Read Personal Notes →](/blog/life/)
+
+## 🎨 Arts and Games
+
+I recently started Minecraft adventure. I am looking forwards to building some creative arts pieces and sharing them them here :)
+
+[Read Arts Notes →](/blog/arts/)
+
+---
+
+## 📬 Say Hello!
+
+Thanks for stopping by!
+
+You can find me on:
+
+- [GitHub](https://github.com/KewalinSamart)
+
+---
