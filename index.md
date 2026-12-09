@@ -1,8 +1,6 @@
-
 ---
-layout: page
-title: "Home"
-permalink: /
+layout: home
+title: Home
 ---
 
 # Hi, I'm Kewalin Samart! 👋
@@ -43,7 +41,7 @@ Things I write about:
 
 I love cooking for my loved ones. 
 
-Here I share our favorite Thai and American recipes originating from my family in Thailand and my American partner.
+Here I share our favorite Thai and American recipes originating from my family in Thailand and my partner's.
 
 - Our comfort meals
 - Baking and desserts
@@ -66,7 +64,7 @@ that make life interesting.
 
 ## 🎨 Arts and Games
 
-I recently started Minecraft adventure. I am looking forwards to building some creative arts pieces and sharing them them here :)
+I recently started a Minecraft adventure. I am looking forwards to building some creative arts pieces and sharing them them here :)
 
 [Read Arts Notes →](/blog/arts/)
 
