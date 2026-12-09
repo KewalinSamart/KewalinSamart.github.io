@@ -1,7 +1,6 @@
 ---
-layout: page
-title: ""
-permalink: /
+layout: default
+title: Home
 ---
 
 # Hi, I'm Kewalin Samart! 👋
