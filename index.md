@@ -1,6 +1,7 @@
 ---
 layout: page
-title: Home
+title: ""
+permalink: /
 ---
 
 # Hi, I'm Kewalin Samart! 👋
